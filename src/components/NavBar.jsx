@@ -1,4 +1,4 @@
-import {Link} from 'react-router-dom'
+import {Link} from 'react-router-dom';
 const NavBar = () => {
     return(
         <div>
@@ -15,7 +15,6 @@ const NavBar = () => {
                     <Link className='tv'>TV show</Link>
                     <Link className='tv'>Movies</Link>
                     <Link to='/' className='links'>Logout</Link>
-
                 </ul>
             </nav>
         </div>

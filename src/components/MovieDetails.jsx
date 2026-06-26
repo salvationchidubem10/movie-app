@@ -8,7 +8,7 @@ export default function MovieDetails(){
     const {id} = useParams();
     const navigate = useNavigate();
     useEffect( () => {
-            axios.get(`http://localhost:5000/api/movie/${id}`)
+            axios.get(`https://movie-backend-2-xs90.onrender.com/api/movie/${id}`)
             .then((response) => {
                 const foundMovie = response.data.find(m => m.id === Number(id));
                 setMovies(foundMovie);

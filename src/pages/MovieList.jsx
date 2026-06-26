@@ -9,7 +9,7 @@ export default function MovieList() {
     const [searchQuery, setSearchQuery] = useState('');
     const [filteredMovie, setFilteredMovie] = useState([]);
     useEffect( () => {
-        axios.get('https://movie-app-back-co0c.onrender.com/api/movie')
+        axios.get('https://movie-backend-2-xs90.onrender.com/api/movie')
         .then((response) => {
             setMovies(response.data);
         })
